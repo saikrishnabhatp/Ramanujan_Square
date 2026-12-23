@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ramanujan Square Generator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page-shell">
+    <section class="card">
+      <div class="hero">
+        <h1>Ramanujan Square</h1>
+        <p>Enter your date of birth and see the magic of a Ramanujan magic square.</p>
+      </div>
+      <form id="dob-form" class="form-grid">
+        <label>
+          Day
+          <input id="day" type="number" min="1" max="31" placeholder="DD" required />
+        </label>
+        <label>
+          Month
+          <input id="month" type="number" min="1" max="12" placeholder="MM" required />
+        </label>
+        <label>
+          Year
+          <input id="year" type="number" min="1900" max="2099" placeholder="YYYY" required />
+        </label>
+        <button type="submit" class="primary-button">Build Square</button>
+      </form>
+      <p id="result-text" class="form-error" aria-live="polite"></p>
+      <div id="output" class="output hidden">
+        <div class="table-wrap main-square-wrap">
+          <table id="square-table" aria-label="Ramanujan square"></table>
+        </div>
+        <section class="groups-section" aria-labelledby="groups-heading">
+          <h2 id="groups-heading">Hidden Sum Patterns</h2>
+          <div id="groups-grid" class="groups-grid"></div>
+        </section>
+      </div>
+      <div class="note">
+        <h2>How it works</h2>
+        <p>Elements belonging to the same colour square adds up to the same total and the top row is your date of birth.</p>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
